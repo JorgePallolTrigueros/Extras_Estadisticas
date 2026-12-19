@@ -1,0 +1,10 @@
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+/resguardo-local/
+node_modules/
+*.log
